@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdulqader Firas — Resume</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+    <script src="/_sdk/element_sdk.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      .fade-up {
+        opacity: 0;
+        transform: translateY(24px);
+        animation: fadeUp 0.6s ease forwards;
+      }
+      @keyframes fadeUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .stagger-1 { animation-delay: 0.1s; }
+      .stagger-2 { animation-delay: 0.2s; }
+      .stagger-3 { animation-delay: 0.3s; }
+      .stagger-4 { animation-delay: 0.4s; }
+      .stagger-5 { animation-delay: 0.5s; }
+      .stagger-6 { animation-delay: 0.6s; }
+      .skill-tag {
+        transition: transform 0.2s, box-shadow 0.2s;
+      }
+      .skill-tag:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      }
+      .section-card {
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .section-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 30px rgba(14, 165, 233, 0.08);
+      }
+    </style>
+    <style>
+      body { box-sizing: border-box; }
+    </style>
+    <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  </head>
+  <body
+    class="h-full"
+    style="background-color: #060d1a; font-family: &quot;DM Sans&quot;, sans-serif;"
+  >
+    <div id="app-wrapper" class="h-full w-full overflow-auto">
+      <!-- Download PDF Button -->
+      <div class="flex justify-end mb-4" style="padding: 16px 16px 0 16px;">
+        <button
+          id="download-pdf-btn"
+          type="button"
+          class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold shadow transition bg-[#38bdf8] hover:bg-[#0ea5e9] text-white"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-5 w-5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"
+            />
+          </svg>
+          Download PDF
+        </button>
+      </div>
+      <!-- Decorative top bar -->
+      <div
+        style="height: 4px; background: linear-gradient(90deg, #38bdf8, #818cf8, #34d399);"
+      ></div>
+      <div class="w-full max-w-3xl mx-auto px-4 py-10 sm:px-8">
+        <!-- Header -->
+        <header class="fade-up text-center mb-10">
+          <h1
+            id="fullName"
+            class="text-4xl sm:text-5xl font-bold mb-2"
+            style="font-family: &quot;Playfair Display&quot;, serif; color: #e2e8f0;"
+          >
+            Abdulqader Firas Abdulqader
+          </h1>
+          <p id="jobTitle" class="text-lg mb-4" style="color: #38bdf8">
+            Junior Backend Developer
+          </p>
+          <div
+            class="flex flex-wrap items-center justify-center gap-3 text-sm"
+            style="color: #64748b"
+          >
+            <span class="flex items-center gap-1"
+              ><i data-lucide="map-pin" style="width: 14px; height: 14px"></i>
+              Baghdad, Iraq</span
+            >
+            <span style="color: #1e3a5f">•</span>
+            <a
+              href="mailto:kadvii14@gmail.com"
+              class="flex items-center gap-1 hover:underline"
+              style="color: #64748b"
+              ><i data-lucide="mail" style="width: 14px; height: 14px"></i>
+              kadvii14@gmail.com</a
+            >
+            <span style="color: #1e3a5f">•</span>
+            <span class="flex items-center gap-1"
+              ><i data-lucide="phone" style="width: 14px; height: 14px"></i>
+              07810771804</span
+            >
+            <span style="color: #1e3a5f">•</span>
+            <a
+              href="https://github.com/kadvii"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center gap-1 hover:underline"
+              style="color: #64748b"
+              ><i data-lucide="github" style="width: 14px; height: 14px"></i>
+              kadvii</a
+            >
+            <span style="color: #1e3a5f">•</span>
+            <span class="flex items-center gap-1"
+              ><i data-lucide="linkedin" style="width: 14px; height: 14px"></i>
+              Abdulqader Hafiz</span
+            >
+          </div>
+        </header>
+
+        <!-- Summary -->
+        <section
+          class="fade-up stagger-1 section-card rounded-xl p-6 mb-5"
+          style="background: #0c1525; border: 1px solid #1a2d4a"
+        >
+          <h2
+            class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest mb-3"
+            style="color: #38bdf8"
+          >
+            <i data-lucide="user" style="width: 16px; height: 16px"></i> Summary
+          </h2>
+          <p id="summaryText" class="leading-relaxed" style="color: #94a3b8">
+            Junior Backend Developer with hands-on experience building scalable
+            Web APIs using ASP.NET Core and SQL Server. Skilled in
+            authentication systems, API design, and database integration.
+            Focused on writing clean, maintainable code and developing
+            real-world backend solutions.
+          </p>
+        </section>
+
+        <!-- Skills -->
+        <section
+          class="fade-up stagger-2 section-card rounded-xl p-6 mb-5"
+          style="background: #0c1525; border: 1px solid #1a2d4a"
+        >
+          <h2
+            class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest mb-4"
+            style="color: #38bdf8"
+          >
+            <i data-lucide="code-2" style="width: 16px; height: 16px"></i>
+            Technical Skills
+          </h2>
+          <div class="flex flex-wrap gap-2">
+            <!-- Sky blue group -->
+            <span
+              class="skill-tag px-3 py-1.5 rounded-full text-sm font-medium"
+              style="background: #38bdf822; color: #38bdf8; border: 1px solid #38bdf844;"
+              >C#</span
+            >
+            <span
+              class="skill-tag px-3 py-1.5 rounded-full text-sm font-medium"
+              style="background: #38bdf822; color: #38bdf8; border: 1px solid #38bdf844;"
+              >Python</span
+            >
+            <!-- Periwinkle group -->
+            <span
+              class="skill-tag px-3 py-1.5 rounded-full text-sm font-medium"
+              style="background: #818cf822; color: #818cf8; border: 1px solid #818cf844;"
+              >ASP.NET Core</span
+            >
+            <span
+              class="skill-tag px-3 py-1.5 rounded-full text-sm font-medium"
+              style="background: #818cf822; color: #818cf8; border: 1px solid #818cf844;"
+              >REST APIs</span
+            >
+            <!-- Emerald group -->
+            <span
+              class="skill-tag px-3 py-1.5 rounded-full text-sm font-medium"
+              style="background: #34d39922; color: #34d399; border: 1px solid #34d39944;"
+              >SQL Server</span
+            >
+            <!-- Amber group -->
+            <span
+              class="skill-tag px-3 py-1.5 rounded-full text-sm font-medium"
+              style="background: #fb923c22; color: #fb923c; border: 1px solid #fb923c44;"
+              >JWT Auth</span
+            >
+            <span
+              class="skill-tag px-3 py-1.5 rounded-full text-sm font-medium"
+              style="background: #fb923c22; color: #fb923c; border: 1px solid #fb923c44;"
+              >RBAC</span
+            >
+            <!-- Lime green group -->
+            <span
+              class="skill-tag px-3 py-1.5 rounded-full text-sm font-medium"
+              style="background: #4ade8022; color: #4ade80; border: 1px solid #4ade8044;"
+              >Git</span
+            >
+            <span
+              class="skill-tag px-3 py-1.5 rounded-full text-sm font-medium"
+              style="background: #4ade8022; color: #4ade80; border: 1px solid #4ade8044;"
+              >Postman</span
+            >
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section
+          class="fade-up stagger-3 section-card rounded-xl p-6 mb-5"
+          style="background: #0c1525; border: 1px solid #1a2d4a"
+        >
+          <h2
+            class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest mb-4"
+            style="color: #38bdf8"
+          >
+            <i data-lucide="folder-open" style="width: 16px; height: 16px"></i>
+            Projects
+          </h2>
+          <div class="mb-5">
+            <div class="flex items-center gap-2 mb-1">
+              <h3 class="font-bold" style="color: #e2e8f0">
+                Electronic Visa Management System (eVisa)
+              </h3>
+              <a
+                href="https://github.com/kadvii"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i
+                  data-lucide="external-link"
+                  style="width: 14px; height: 14px; color: #818cf8"
+                ></i
+              ></a>
+            </div>
+            <ul
+              class="list-disc list-inside space-y-1 text-sm"
+              style="color: #64748b"
+            >
+              <li>
+                Built scalable backend APIs using ASP.NET Core for visa
+                applications &amp; user management
+              </li>
+              <li>
+                Implemented JWT authentication with role-based access (Admin,
+                Employee, User)
+              </li>
+              <li>
+                Designed modular API architecture for multiple roles and
+                workflows
+              </li>
+              <li>
+                Integrated SQL Server with Entity Framework Core for data
+                management
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-bold mb-1" style="color: #e2e8f0">
+              Heartbeat Sensor with GPS Tracking
+            </h3>
+            <ul
+              class="list-disc list-inside space-y-1 text-sm"
+              style="color: #64748b"
+            >
+              <li>
+                Developed wearable system for real-time heart rate monitoring
+                &amp; location tracking
+              </li>
+              <li>
+                Integrated GPS data processing for accurate location updates
+              </li>
+              <li>Focused on reliability and real-time data handling</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Experience -->
+        <section
+          class="fade-up stagger-4 section-card rounded-xl p-6 mb-5"
+          style="background: #0c1525; border: 1px solid #1a2d4a"
+        >
+          <h2
+            class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest mb-4"
+            style="color: #38bdf8"
+          >
+            <i data-lucide="briefcase" style="width: 16px; height: 16px"></i>
+            Experience
+          </h2>
+          <h3 class="font-bold" style="color: #e2e8f0">
+            Customer Care Representative
+          </h3>
+          <p class="text-sm mb-2" style="color: #818cf8">
+            Alwatani (Earthlink)
+          </p>
+          <ul
+            class="list-disc list-inside space-y-1 text-sm"
+            style="color: #64748b"
+          >
+            <li>
+              Managed high-volume customer support and resolved technical issues
+              efficiently
+            </li>
+            <li>
+              Improved customer satisfaction through clear communication and
+              problem-solving
+            </li>
+          </ul>
+        </section>
+
+        <!-- Education -->
+        <section
+          class="fade-up stagger-5 section-card rounded-xl p-6 mb-5"
+          style="background: #0c1525; border: 1px solid #1a2d4a"
+        >
+          <h2
+            class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest mb-4"
+            style="color: #38bdf8"
+          >
+            <i
+              data-lucide="graduation-cap"
+              style="width: 16px; height: 16px"
+            ></i>
+            Education
+          </h2>
+          <div class="flex justify-between items-baseline flex-wrap gap-2">
+            <div>
+              <h3 class="font-bold" style="color: #e2e8f0">
+                Bachelor of Computer Engineering Technology
+              </h3>
+              <p class="text-sm" style="color: #64748b">
+                Al-Nisoor University College
+              </p>
+            </div>
+            <span
+              class="text-sm font-medium px-3 py-1 rounded-full"
+              style="background: #818cf822; color: #818cf8"
+              >2019 – 2023</span
+            >
+          </div>
+        </section>
+
+        <!-- Certifications -->
+        <section
+          class="fade-up stagger-6 section-card rounded-xl p-6 mb-8"
+          style="background: #0c1525; border: 1px solid #1a2d4a"
+        >
+          <h2
+            class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest mb-4"
+            style="color: #38bdf8"
+          >
+            <i data-lucide="award" style="width: 16px; height: 16px"></i>
+            Certifications
+          </h2>
+          <div class="flex flex-wrap gap-2">
+            <span
+              class="px-3 py-1.5 rounded-lg text-sm"
+              style="background: #38bdf815; color: #94a3b8; border: 1px solid #1a2d4a;"
+              >🛡️ Certified Ethical Hacker (CEH)</span
+            >
+            <span
+              class="px-3 py-1.5 rounded-lg text-sm"
+              style="background: #38bdf815; color: #94a3b8; border: 1px solid #1a2d4a;"
+              >☁️ Google IT Support Fundamentals</span
+            >
+            <span
+              class="px-3 py-1.5 rounded-lg text-sm"
+              style="background: #38bdf815; color: #94a3b8; border: 1px solid #1a2d4a;"
+              >🖥️ ITS</span
+            >
+            <span
+              class="px-3 py-1.5 rounded-lg text-sm"
+              style="background: #38bdf815; color: #94a3b8; border: 1px solid #1a2d4a;"
+              >🔌 Optical Fiber Training — Alwatani</span
+            >
+          </div>
+        </section>
+      </div>
+    </div>
+    <script>
+      // PDF Download — directly download the existing PDF file
+      document.addEventListener("DOMContentLoaded", function () {
+        const btn = document.getElementById("download-pdf-btn");
+        if (btn) {
+          btn.addEventListener("click", function () {
+            const link = document.createElement("a");
+            link.href = "Abdulqader Firas Abdulqader.pdf";
+            link.download = "Abdulqader Firas Abdulqader.pdf";
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+          });
+        }
+      });
+
+      const defaultConfig = {
+        background_color: "#060d1a",
+        card_color: "#0c1525",
+        text_color: "#94a3b8",
+        accent_color: "#38bdf8",
+        heading_color: "#e2e8f0",
+        font_family: "DM Sans",
+        font_size: 16,
+        full_name: "Abdulqader Firas Abdulqader",
+        job_title: "Junior Backend Developer",
+        summary_text:
+          "Junior Backend Developer with hands-on experience building scalable Web APIs using ASP.NET Core and SQL Server. Skilled in authentication systems, API design, and database integration. Focused on writing clean, maintainable code and developing real-world backend solutions.",
+      };
+
+      function applyConfig(config) {
+        const c = { ...defaultConfig, ...config };
+        const base = c.font_size || defaultConfig.font_size;
+        const font = c.font_family || defaultConfig.font_family;
+
+        document.body.style.backgroundColor = c.background_color;
+        document.body.style.fontFamily = `${font}, sans-serif`;
+        document.body.style.fontSize = `${base}px`;
+
+        document.getElementById("fullName").textContent =
+          c.full_name || defaultConfig.full_name;
+        document.getElementById("fullName").style.color = c.heading_color;
+        document.getElementById("fullName").style.fontFamily =
+          `'Playfair Display', ${font}, serif`;
+        document.getElementById("fullName").style.fontSize = `${base * 2.5}px`;
+
+        const name = c.full_name || defaultConfig.full_name;
+        const parts = name.trim().split(/\s+/);
+        if (document.getElementById("initials")) {
+          document.getElementById("initials").textContent =
+            (parts[0]?.[0] || "") + (parts[parts.length - 1]?.[0] || "");
+          document.getElementById("initials").style.color = c.background_color;
+        }
+
+        document.getElementById("jobTitle").textContent =
+          c.job_title || defaultConfig.job_title;
+        document.getElementById("jobTitle").style.color = c.accent_color;
+        document.getElementById("jobTitle").style.fontSize =
+          `${base * 1.125}px`;
+
+        document.getElementById("summaryText").textContent =
+          c.summary_text || defaultConfig.summary_text;
+        document.getElementById("summaryText").style.color = c.text_color;
+
+        document.querySelectorAll(".section-card").forEach((card) => {
+          card.style.background = c.card_color;
+        });
+
+        document.querySelectorAll(".section-card h2").forEach((h) => {
+          h.style.color = c.accent_color;
+        });
+
+        document.querySelectorAll(".section-card h3").forEach((h) => {
+          h.style.color = c.heading_color;
+        });
+      }
+
+      lucide.createIcons();
+
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (config) => applyConfig(config),
+        mapToCapabilities: (config) => ({
+          recolorables: [
+            {
+              get: () => config.background_color || defaultConfig.background_color,
+              set: (v) => {
+                config.background_color = v;
+                window.elementSdk.setConfig({ background_color: v });
+              },
+            },
+            {
+              get: () => config.card_color || defaultConfig.card_color,
+              set: (v) => {
+                config.card_color = v;
+                window.elementSdk.setConfig({ card_color: v });
+              },
+            },
+            {
+              get: () => config.text_color || defaultConfig.text_color,
+              set: (v) => {
+                config.text_color = v;
+                window.elementSdk.setConfig({ text_color: v });
+              },
+            },
+            {
+              get: () => config.accent_color || defaultConfig.accent_color,
+              set: (v) => {
+                config.accent_color = v;
+                window.elementSdk.setConfig({ accent_color: v });
+              },
+            },
+            {
+              get: () => config.heading_color || defaultConfig.heading_color,
+              set: (v) => {
+                config.heading_color = v;
+                window.elementSdk.setConfig({ heading_color: v });
+              },
+            },
+          ],
+          borderables: [],
+          fontEditable: {
+            get: () => config.font_family || defaultConfig.font_family,
+            set: (v) => {
+              config.font_family = v;
+              window.elementSdk.setConfig({ font_family: v });
+            },
+          },
+          fontSizeable: {
+            get: () => config.font_size || defaultConfig.font_size,
+            set: (v) => {
+              config.font_size = v;
+              window.elementSdk.setConfig({ font_size: v });
+            },
+          },
+        }),
+        mapToEditPanelValues: (config) =>
+          new Map([
+            ["full_name", config.full_name || defaultConfig.full_name],
+            ["job_title", config.job_title || defaultConfig.job_title],
+            ["summary_text", config.summary_text || defaultConfig.summary_text],
+          ]),
+      });
+    </script>
+  </body>
+</html>
